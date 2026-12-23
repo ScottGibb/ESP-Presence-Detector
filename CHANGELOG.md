@@ -2,7 +2,6 @@
 
 ## [1.1.1](https://github.com/ScottGibb/ESP-Presence-Detector/compare/v1.1.0...v1.1.1) (2026-12-23)
 
-
 ### Bug Fixes
 
 * **erc:** use power symbols on the PIR and LDR supply nets ([3e0a986](https://github.com/ScottGibb/ESP-Presence-Detector/commit/3e0a98651ac4fb9e033b38cc33429d0f488b3854))
